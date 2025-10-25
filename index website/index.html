@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TRUHEVN</title>
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #000;
+      color: #fff;
+      font-family: "Helvetica Neue", sans-serif;
+      overflow-x: hidden;
+      position: relative;
+      line-height: 1.8;
+    }
+
+    /* ==== BLOOD SPLATTERS ==== */
+    .blood-left,
+    .blood-right {
+      position: fixed;
+      top: 0;
+      width: 300px;
+      height: 100%;
+      background-repeat: no-repeat;
+      background-position: center;
+      background-size: cover;
+      z-index: 1;
+      opacity: 0.6;
+      pointer-events: none;
+    }
+
+    .blood-left {
+      left: 0;
+      background-image: url('blood_left.png');
+    }
+
+    .blood-right {
+      right: 0;
+      background-image: url('blood_right.png');
+    }
+
+    /* ==== HEADER ==== */
+    header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      background-color: rgba(0, 0, 0, 0.9);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 25px 60px;
+      z-index: 10;
+      border-bottom: 1px solid #222;
+    }
+
+    header img {
+      width: 80px;
+      height: auto;
+      filter: brightness(0) invert(1);
+      z-index: 10;
+    }
+
+    nav a {
+      color: #bbb;
+      text-decoration: none;
+      margin-left: 40px;
+      font-size: 18px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      transition: color 0.3s, transform 0.2s;
+    }
+
+    nav a:hover {
+      color: #ff3333;
+      transform: scale(1.05);
+    }
+
+    /* ==== SECTIONS ==== */
+    section {
+      padding: 220px 20px 180px;
+      text-align: center;
+      max-width: 1000px;
+      margin: 0 auto;
+      position: relative;
+      z-index: 5;
+    }
+
+    h1 {
+      font-size: 48px;
+      font-weight: 300;
+      letter-spacing: 4px;
+      margin-bottom: 80px;
+      color: #fff;
+    }
+
+    /* ==== PIECES ==== */
+    .collection {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 60px;
+      margin-top: 100px;
+    }
+
+    .piece {
+      background-color: #111;
+      border: 1px solid #333;
+      border-radius: 16px;
+      overflow: hidden;
+      width: 320px;
+      box-shadow: 0 0 25px rgba(255, 255, 255, 0.1);
+      transition: all 0.3s ease;
+    }
+
+    .piece:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 40px rgba(255, 50, 50, 0.25);
+    }
+
+    .piece img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* ==== STORY ==== */
+    .story {
+      max-width: 850px;
+      margin: 0 auto;
+      font-size: 18px;
+      color: #ccc;
+      text-align: left;
+    }
+
+    .story p {
+      margin-bottom: 40px;
+    }
+
+    /* ==== FOOTER ==== */
+    footer {
+      text-align: center;
+      padding: 120px 20px;
+      border-top: 1px solid #222;
+      color: #777;
+      font-size: 15px;
+      background-color: #000;
+      position: relative;
+      z-index: 5;
+    }
+
+    footer a {
+      color: #bbb;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    footer a:hover {
+      color: #ff3333;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- BLOOD EFFECTS -->
+  <div class="blood-left"></div>
+  <div class="blood-right"></div>
+
+  <!-- HEADER -->
+  <header>
+    <img src="logo.png" alt="TRUHEVN Logo" />
+    <nav>
+      <a href="#pieces">Pieces</a>
+      <a href="#story">Story</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- PIECES -->
+  <section id="pieces">
+    <h1>TRUHEVN COLLECTION</h1>
+    <div class="collection">
+      <div class="piece">
+        <img src="fertig1.png" alt="Truhevn Piece 1">
+      </div>
+      <div class="piece">
+        <img src="fertig2.png" alt="Truhevn Piece 2">
+      </div>
+      <div class="piece">
+        <img src="fertig3.png" alt="Truhevn Piece 3">
+      </div>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section id="story">
+    <h1>Our Story</h1>
+    <div class="story">
+      <p>
+        TRUHEVN was born where ambition meets belief — in Klagenfurt, Austria.  
+        Two brothers in spirit, moving with divine vision and raw street drive.  
+        A label made to bridge heaven and hustle.
+      </p>
+      <p>
+        TRUHEVN isn’t just clothing — it’s motion.  
+        It’s what you wear when you’re flying down the block on a Surron,  
+        or walking through school with that untouchable confidence.  
+        We design for the chosen few who don’t follow — they set the tone.
+      </p>
+      <p>
+        The brand draws inspiration from Chrome Hearts’ rebellion and Purple’s precision,  
+        mixing spiritual symbols with real street energy.  
+        Every thread carries the message: Faith over fear. Hustle over hype.
+      </p>
+      <p>
+        Our mission: craft gear for believers in their own purpose.  
+        Whether you’re in the city or the clouds, TRUHEVN reminds you —  
+        the grind is sacred. The vision is holy. The fit is forever.
+      </p>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <footer id="contact">
+    <p>
+      © 2025 TRUHEVN — Founded in Klagenfurt, Austria<br><br>
+      Instagram: <a href="https://www.instagram.com/kai.heidegger" target="_blank">@kai.heidegger</a><br>
+      Email: <a href="mailto:contact@truhevn.com">contact@truhevn.com</a><br><br>
+      Faith • Gang • Culture • Lifestyle
+    </p>
+  </footer>
+
+</body>
+</html>
